@@ -1,0 +1,3555 @@
+{
+  "app": "UMNG Schedule Planner Catalog",
+  "schemaVersion": 1,
+  "institution": "Universidad Militar Nueva Granada",
+  "program": "Ingeniería Multimedia",
+  "campus": "Campus Nueva Granada, Cajicá, Colombia",
+  "periods": [
+    "2026-I",
+    "2026-II"
+  ],
+  "exportedAt": "2026-11-29",
+  "offerings": [
+    {
+      "id": "2026-I|Cálculo Diferencial|Teoría|MUL A",
+      "period": "2026-I",
+      "subject": "Cálculo Diferencial",
+      "type": "Teoría",
+      "group": "MUL A",
+      "summary": "Lunes 16:00-18:00; Miércoles 16:00-18:00",
+      "hours": 4,
+      "blocks": [
+        {
+          "day": "Lunes",
+          "start": "16:00",
+          "end": "18:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410"
+        },
+        {
+          "day": "Miércoles",
+          "start": "16:00",
+          "end": "18:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-I|Cálculo Diferencial|Teoría|MUL B",
+      "period": "2026-I",
+      "subject": "Cálculo Diferencial",
+      "type": "Teoría",
+      "group": "MUL B",
+      "summary": "Lunes 14:00-16:00; Jueves 14:00-16:00",
+      "hours": 4,
+      "blocks": [
+        {
+          "day": "Lunes",
+          "start": "14:00",
+          "end": "16:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410"
+        },
+        {
+          "day": "Jueves",
+          "start": "14:00",
+          "end": "16:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-I|Cálculo Diferencial|Teoría|MUL C",
+      "period": "2026-I",
+      "subject": "Cálculo Diferencial",
+      "type": "Teoría",
+      "group": "MUL C",
+      "summary": "Martes 16:00-18:00; Viernes 16:00-18:00",
+      "hours": 4,
+      "blocks": [
+        {
+          "day": "Martes",
+          "start": "16:00",
+          "end": "18:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410"
+        },
+        {
+          "day": "Viernes",
+          "start": "16:00",
+          "end": "18:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-I|Física Mecánica|Teoría|MUL A",
+      "period": "2026-I",
+      "subject": "Física Mecánica",
+      "type": "Teoría",
+      "group": "MUL A",
+      "summary": "Jueves 12:00-13:00; Viernes 12:00-14:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Jueves",
+          "start": "12:00",
+          "end": "13:00",
+          "hours": 1,
+          "code": "10020131",
+          "room": null,
+          "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+        },
+        {
+          "day": "Viernes",
+          "start": "12:00",
+          "end": "14:00",
+          "hours": 2,
+          "code": "10020131",
+          "room": null,
+          "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+        }
+      ],
+      "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-I|Física Mecánica|Teoría|MUL B",
+      "period": "2026-I",
+      "subject": "Física Mecánica",
+      "type": "Teoría",
+      "group": "MUL B",
+      "summary": "Lunes 09:00-10:00; Jueves 10:00-12:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Lunes",
+          "start": "09:00",
+          "end": "10:00",
+          "hours": 1,
+          "code": "10020131",
+          "room": null,
+          "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+        },
+        {
+          "day": "Jueves",
+          "start": "10:00",
+          "end": "12:00",
+          "hours": 2,
+          "code": "10020131",
+          "room": null,
+          "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+        }
+      ],
+      "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-I|Programación II|Teoría/práctica|MUL A",
+      "period": "2026-I",
+      "subject": "Programación II",
+      "type": "Teoría/práctica",
+      "group": "MUL A",
+      "summary": "Jueves 08:00-11:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Jueves",
+          "start": "08:00",
+          "end": "11:00",
+          "hours": 3,
+          "code": "1800103",
+          "room": "Sistemas (salón según PDF 2026-I)",
+          "url": "https://umng.edu.co/documents/20127/405582/TECNOLOGIAS%2BDEL%2BCONOCIMIENTO%2B%28CAMPUS%29%2B%284%29.pdf/4f04d9af-f683-e1f0-c357-e510f3d7419f?t=1765454861193"
+        }
+      ],
+      "url": "https://umng.edu.co/documents/20127/405582/TECNOLOGIAS%2BDEL%2BCONOCIMIENTO%2B%28CAMPUS%29%2B%284%29.pdf/4f04d9af-f683-e1f0-c357-e510f3d7419f?t=1765454861193",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-I|Química|Teoría|MUL A",
+      "period": "2026-I",
+      "subject": "Química",
+      "type": "Teoría",
+      "group": "MUL A",
+      "summary": "Sábado 11:00-14:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Sábado",
+          "start": "11:00",
+          "end": "14:00",
+          "hours": 3,
+          "code": "130001",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-I|Química|Teoría|MUL B",
+      "period": "2026-I",
+      "subject": "Química",
+      "type": "Teoría",
+      "group": "MUL B",
+      "summary": "Miércoles 12:00-13:00; Viernes 12:00-14:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Miércoles",
+          "start": "12:00",
+          "end": "13:00",
+          "hours": 1,
+          "code": "130001",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        },
+        {
+          "day": "Viernes",
+          "start": "12:00",
+          "end": "14:00",
+          "hours": 2,
+          "code": "130001",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-I|Química|Teoría|MUL C",
+      "period": "2026-I",
+      "subject": "Química",
+      "type": "Teoría",
+      "group": "MUL C",
+      "summary": "Miércoles 16:00-17:00; Jueves 16:00-18:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Miércoles",
+          "start": "16:00",
+          "end": "17:00",
+          "hours": 1,
+          "code": "130001",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        },
+        {
+          "day": "Jueves",
+          "start": "16:00",
+          "end": "18:00",
+          "hours": 2,
+          "code": "130001",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+      "period": "2026-I",
+      "subject": "Física Mecánica",
+      "type": "Laboratorio",
+      "group": "MUL LAB 1",
+      "summary": "Miércoles 10:00-12:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Miércoles",
+          "start": "10:00",
+          "end": "12:00",
+          "hours": 2,
+          "code": "10110101",
+          "room": null,
+          "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+        }
+      ],
+      "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+      "period": "2026-I",
+      "subject": "Física Mecánica",
+      "type": "Laboratorio",
+      "group": "MUL LAB 2",
+      "summary": "Miércoles 08:00-10:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Miércoles",
+          "start": "08:00",
+          "end": "10:00",
+          "hours": 2,
+          "code": "10110101",
+          "room": null,
+          "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+        }
+      ],
+      "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+      "period": "2026-I",
+      "subject": "Física Mecánica",
+      "type": "Laboratorio",
+      "group": "MUL LAB 3",
+      "summary": "Viernes 10:00-12:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Viernes",
+          "start": "10:00",
+          "end": "12:00",
+          "hours": 2,
+          "code": "10110101",
+          "room": null,
+          "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+        }
+      ],
+      "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+      "period": "2026-I",
+      "subject": "Física Mecánica",
+      "type": "Laboratorio",
+      "group": "MUL LAB 4",
+      "summary": "Martes 13:00-15:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Martes",
+          "start": "13:00",
+          "end": "15:00",
+          "hours": 2,
+          "code": "10110101",
+          "room": null,
+          "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+        }
+      ],
+      "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
+      "period": "2026-I",
+      "subject": "Física Mecánica",
+      "type": "Laboratorio",
+      "group": "MUL LAB 5",
+      "summary": "Lunes 13:00-15:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Lunes",
+          "start": "13:00",
+          "end": "15:00",
+          "hours": 2,
+          "code": "10110101",
+          "room": null,
+          "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+        }
+      ],
+      "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-I|Química|Laboratorio|MUL LAB 4",
+      "period": "2026-I",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 4",
+      "summary": "Martes 08:00-10:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Martes",
+          "start": "08:00",
+          "end": "10:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-I|Química|Laboratorio|MUL LAB 5",
+      "period": "2026-I",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 5",
+      "summary": "Martes 10:00-12:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Martes",
+          "start": "10:00",
+          "end": "12:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-I|Química|Laboratorio|MUL LAB 6",
+      "period": "2026-I",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 6",
+      "summary": "Lunes 12:00-14:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Lunes",
+          "start": "12:00",
+          "end": "14:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-I|Química|Laboratorio|MUL LAB 7",
+      "period": "2026-I",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 7",
+      "summary": "Jueves 11:00-13:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Jueves",
+          "start": "11:00",
+          "end": "13:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-I|Química|Laboratorio|MUL LAB 8",
+      "period": "2026-I",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 8",
+      "summary": "Jueves 10:00-12:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Jueves",
+          "start": "10:00",
+          "end": "12:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-I|Química|Laboratorio|MUL LAB 9",
+      "period": "2026-I",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 9",
+      "summary": "Lunes 08:00-10:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Lunes",
+          "start": "08:00",
+          "end": "10:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+        }
+      ],
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Cálculo Diferencial|Teoría|MUL A",
+      "period": "2026-II",
+      "subject": "Cálculo Diferencial",
+      "type": "Teoría",
+      "group": "MUL A",
+      "summary": "Lunes 16:00-18:00; Miércoles 16:00-18:00",
+      "hours": 4,
+      "blocks": [
+        {
+          "day": "Lunes",
+          "start": "16:00",
+          "end": "18:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf"
+        },
+        {
+          "day": "Miércoles",
+          "start": "16:00",
+          "end": "18:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-II|Cálculo Diferencial|Teoría|MUL B",
+      "period": "2026-II",
+      "subject": "Cálculo Diferencial",
+      "type": "Teoría",
+      "group": "MUL B",
+      "summary": "Lunes 14:00-16:00; Jueves 14:00-16:00",
+      "hours": 4,
+      "blocks": [
+        {
+          "day": "Lunes",
+          "start": "14:00",
+          "end": "16:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf"
+        },
+        {
+          "day": "Jueves",
+          "start": "14:00",
+          "end": "16:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-II|Cálculo Diferencial|Teoría|MUL C",
+      "period": "2026-II",
+      "subject": "Cálculo Diferencial",
+      "type": "Teoría",
+      "group": "MUL C",
+      "summary": "Martes 16:00-18:00; Viernes 16:00-18:00",
+      "hours": 4,
+      "blocks": [
+        {
+          "day": "Martes",
+          "start": "16:00",
+          "end": "18:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf"
+        },
+        {
+          "day": "Viernes",
+          "start": "16:00",
+          "end": "18:00",
+          "hours": 2,
+          "code": "160006",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-II|Física Mecánica|Teoría|MUL A",
+      "period": "2026-II",
+      "subject": "Física Mecánica",
+      "type": "Teoría",
+      "group": "MUL A",
+      "summary": "Jueves 12:00-13:00; Viernes 12:00-14:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Jueves",
+          "start": "12:00",
+          "end": "13:00",
+          "hours": 1,
+          "code": "10020131",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+        },
+        {
+          "day": "Viernes",
+          "start": "12:00",
+          "end": "14:00",
+          "hours": 2,
+          "code": "10020131",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-II|Física Mecánica|Teoría|MUL B",
+      "period": "2026-II",
+      "subject": "Física Mecánica",
+      "type": "Teoría",
+      "group": "MUL B",
+      "summary": "Martes 09:00-10:00; Jueves 10:00-12:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Martes",
+          "start": "09:00",
+          "end": "10:00",
+          "hours": 1,
+          "code": "10020131",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+        },
+        {
+          "day": "Jueves",
+          "start": "10:00",
+          "end": "12:00",
+          "hours": 2,
+          "code": "10020131",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-II|Programación II|Teoría/práctica|MUL A",
+      "period": "2026-II",
+      "subject": "Programación II",
+      "type": "Teoría/práctica",
+      "group": "MUL A",
+      "summary": "Jueves 08:00-11:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Jueves",
+          "start": "08:00",
+          "end": "11:00",
+          "hours": 3,
+          "code": "1800103",
+          "room": "Sistemas E302-L",
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/TECNOLOGIAS-DEL-CONOCIMIENTO-CAMPUS.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/TECNOLOGIAS-DEL-CONOCIMIENTO-CAMPUS.pdf",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-II|Química|Teoría|MUL A",
+      "period": "2026-II",
+      "subject": "Química",
+      "type": "Teoría",
+      "group": "MUL A",
+      "summary": "Sábado 11:00-14:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Sábado",
+          "start": "11:00",
+          "end": "14:00",
+          "hours": 3,
+          "code": "130001",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-II|Química|Teoría|MUL B",
+      "period": "2026-II",
+      "subject": "Química",
+      "type": "Teoría",
+      "group": "MUL B",
+      "summary": "Miércoles 12:00-13:00; Viernes 12:00-14:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Miércoles",
+          "start": "12:00",
+          "end": "13:00",
+          "hours": 1,
+          "code": "130001",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        },
+        {
+          "day": "Viernes",
+          "start": "12:00",
+          "end": "14:00",
+          "hours": 2,
+          "code": "130001",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-II|Química|Teoría|MUL C",
+      "period": "2026-II",
+      "subject": "Química",
+      "type": "Teoría",
+      "group": "MUL C",
+      "summary": "Miércoles 16:00-17:00; Jueves 16:00-18:00",
+      "hours": 3,
+      "blocks": [
+        {
+          "day": "Miércoles",
+          "start": "16:00",
+          "end": "17:00",
+          "hours": 1,
+          "code": "130001",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        },
+        {
+          "day": "Jueves",
+          "start": "16:00",
+          "end": "18:00",
+          "hours": 2,
+          "code": "130001",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+    },
+    {
+      "id": "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+      "period": "2026-II",
+      "subject": "Física Mecánica",
+      "type": "Laboratorio",
+      "group": "MUL LAB 1",
+      "summary": "Miércoles 10:00-12:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Miércoles",
+          "start": "10:00",
+          "end": "12:00",
+          "hours": 2,
+          "code": "10110101",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+      "period": "2026-II",
+      "subject": "Física Mecánica",
+      "type": "Laboratorio",
+      "group": "MUL LAB 2",
+      "summary": "Miércoles 08:00-10:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Miércoles",
+          "start": "08:00",
+          "end": "10:00",
+          "hours": 2,
+          "code": "10110101",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+      "period": "2026-II",
+      "subject": "Física Mecánica",
+      "type": "Laboratorio",
+      "group": "MUL LAB 3",
+      "summary": "Viernes 10:00-12:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Viernes",
+          "start": "10:00",
+          "end": "12:00",
+          "hours": 2,
+          "code": "10110101",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+      "period": "2026-II",
+      "subject": "Física Mecánica",
+      "type": "Laboratorio",
+      "group": "MUL LAB 4",
+      "summary": "Viernes 14:00-16:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Viernes",
+          "start": "14:00",
+          "end": "16:00",
+          "hours": 2,
+          "code": "10110101",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Química|Laboratorio|MUL LAB 10",
+      "period": "2026-II",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 10",
+      "summary": "Jueves 11:00-13:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Jueves",
+          "start": "11:00",
+          "end": "13:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Química|Laboratorio|MUL LAB 11",
+      "period": "2026-II",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 11",
+      "summary": "Martes 11:00-13:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Martes",
+          "start": "11:00",
+          "end": "13:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Química|Laboratorio|MUL LAB 12",
+      "period": "2026-II",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 12",
+      "summary": "Miércoles 11:00-13:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Miércoles",
+          "start": "11:00",
+          "end": "13:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Química|Laboratorio|MUL LAB 4",
+      "period": "2026-II",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 4",
+      "summary": "Lunes 12:00-14:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Lunes",
+          "start": "12:00",
+          "end": "14:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Química|Laboratorio|MUL LAB 6",
+      "period": "2026-II",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 6",
+      "summary": "Jueves 10:00-12:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Jueves",
+          "start": "10:00",
+          "end": "12:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Química|Laboratorio|MUL LAB 8",
+      "period": "2026-II",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 8",
+      "summary": "Lunes 10:00-12:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Lunes",
+          "start": "10:00",
+          "end": "12:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    },
+    {
+      "id": "2026-II|Química|Laboratorio|MUL LAB 9",
+      "period": "2026-II",
+      "subject": "Química",
+      "type": "Laboratorio",
+      "group": "MUL LAB 9",
+      "summary": "Martes 08:00-10:00",
+      "hours": 2,
+      "blocks": [
+        {
+          "day": "Martes",
+          "start": "08:00",
+          "end": "10:00",
+          "hours": 2,
+          "code": "1300011",
+          "room": null,
+          "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+        }
+      ],
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+    }
+  ],
+  "sources": [
+    {
+      "code": "F1",
+      "title": "Matemáticas - Campus NG",
+      "period": "2026-I",
+      "description": "Cálculo Diferencial: grupos MUL A/B/C, nivel 2.",
+      "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410"
+    },
+    {
+      "code": "F2",
+      "title": "Física",
+      "period": "2026-I",
+      "description": "Física Mecánica: grupos MUL A/B, nivel 2.",
+      "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+    },
+    {
+      "code": "F3",
+      "title": "Química",
+      "period": "2026-I",
+      "description": "Química: grupos MUL A/B/C, nivel 1.",
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+    },
+    {
+      "code": "F4",
+      "title": "Tecnologías del Conocimiento - Campus",
+      "period": "2026-I",
+      "description": "Programación II: grupo MUL A, nivel 2.",
+      "url": "https://umng.edu.co/documents/20127/405582/TECNOLOGIAS%2BDEL%2BCONOCIMIENTO%2B%28CAMPUS%29%2B%284%29.pdf/4f04d9af-f683-e1f0-c357-e510f3d7419f?t=1765454861193"
+    },
+    {
+      "code": "F5",
+      "title": "Matemáticas - Campus NG",
+      "period": "2026-II",
+      "description": "Cálculo Diferencial: grupos MUL A/B/C, nivel 2.",
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf"
+    },
+    {
+      "code": "F6",
+      "title": "Física",
+      "period": "2026-II",
+      "description": "Física Mecánica: grupos teóricos MUL A/B, nivel 2; laboratorios MUL LAB 1-4.",
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+    },
+    {
+      "code": "F7",
+      "title": "Química",
+      "period": "2026-II",
+      "description": "Química: teoría MUL A/B/C y laboratorios MUL LAB 4/6/8/9/10/11/12.",
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+    },
+    {
+      "code": "F8",
+      "title": "Tecnologías del Conocimiento - Campus",
+      "period": "2026-II",
+      "description": "Programación II: grupo MUL A, nivel 2, Sistemas E302-L.",
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/TECNOLOGIAS-DEL-CONOCIMIENTO-CAMPUS.pdf"
+    },
+    {
+      "code": "F9",
+      "title": "Sección de Bienestar Universitario - Campus NG",
+      "period": "2026-II",
+      "description": "Ejemplos de horarios de Fútbol, Música, Voleibol y Danza folclórica.",
+      "url": "https://umng.edu.co/wp-content/uploads/2026/06/SECCION-DE-BIENESTAR-UNIVERSITARIO-CAMPUS-NG.pdf"
+    },
+    {
+      "code": "F10",
+      "title": "Portal Cargas Académicas UMNG",
+      "period": "Portal",
+      "description": "Listado institucional de cargas académicas por facultad/departamento y campus.",
+      "url": "https://umng.edu.co/estudiantes/cargas-academicas/"
+    },
+    {
+      "code": "F11",
+      "title": "Física - Campus NG",
+      "period": "2026-I",
+      "description": "Laboratorios de Física Mecánica: MUL LAB 1-5 (opciones separadas de teoría).",
+      "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411"
+    },
+    {
+      "code": "F12",
+      "title": "Química - Campus NG",
+      "period": "2026-I",
+      "description": "Laboratorios de Química: MUL LAB 4-9 (opciones separadas de teoría).",
+      "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537"
+    },
+    {
+      "code": "Portal oficial de Cargas Académicas: contiene los enlaces por departamento y campus. Se consultó para identificar las fuentes pertinentes a Campus Nueva Granada.",
+      "title": null,
+      "period": null,
+      "description": null,
+      "url": null
+    }
+  ],
+  "notes": [
+    "Los horarios son registros históricos publicados para 2026-I y 2026-II; no garantizan la oferta de periodos futuros.",
+    "Los horarios de laboratorio se muestran como opciones separadas. Debes confirmar con la coordinación qué laboratorio corresponde a tu grupo teórico.",
+    "No se encontró un grupo curricular inequívoco para Extensión Cultural y Deportiva. Las actividades de Bienestar se presentan solo como referencias, no como equivalencias.",
+    "Las combinaciones precalculadas son compatibilidades horarias entre los grupos publicados, no una confirmación de cupos ni de matrícula conjunta."
+  ],
+  "basePresets": [
+    {
+      "id": "I-001",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-002",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-003",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-004",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-005",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-006",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-007",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-008",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-009",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-010",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-011",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-012",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-013",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-014",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-015",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-016",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-017",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-018",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-019",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL A",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "I-020",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-021",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-022",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-023",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-024",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-025",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-026",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-027",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-028",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-029",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-030",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-031",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-032",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-033",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-034",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-035",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "I-052",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-053",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-054",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-055",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-056",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-057",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-058",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-059",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-060",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-061",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-062",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-063",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-064",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-065",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-066",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-067",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-068",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-069",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-070",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL A",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "I-036",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-037",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-038",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-039",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-040",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-041",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-042",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-043",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-044",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-045",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-046",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-047",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-048",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-049",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-050",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-051",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL B",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "I-071",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-072",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-073",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-074",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-075",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-076",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-077",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-078",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-079",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-080",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-081",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-082",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-083",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-084",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-085",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 6"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-086",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-087",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
+        "2026-I|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-088",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
+        "2026-I|Química|Laboratorio|MUL LAB 5"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "I-089",
+      "period": "2026-I",
+      "groups": [
+        "2026-I|Programación II|Teoría/práctica|MUL A",
+        "2026-I|Física Mecánica|Teoría|MUL A",
+        "2026-I|Química|Teoría|MUL C",
+        "2026-I|Cálculo Diferencial|Teoría|MUL C",
+        "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
+        "2026-I|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-001",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-002",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-003",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-004",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-005",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-006",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-007",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-008",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-009",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-010",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-011",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-012",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-013",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-014",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-015",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-016",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-017",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-018",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-019",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL A",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "AA"
+    },
+    {
+      "id": "II-020",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-021",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-022",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-023",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-024",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-025",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-026",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-027",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-028",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-029",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-030",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-031",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-032",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-033",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-034",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-035",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-036",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-037",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-038",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BA"
+    },
+    {
+      "id": "II-058",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-059",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-060",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-061",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-062",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-063",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-064",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-065",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-066",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-067",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-068",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-069",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-070",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-071",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-072",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-073",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-074",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-075",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-076",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL A",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CA"
+    },
+    {
+      "id": "II-039",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-040",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-041",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-042",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-043",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-044",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-045",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-046",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-047",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-048",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-049",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-050",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-051",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-052",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-053",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-054",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-055",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-056",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-057",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL B",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "BC"
+    },
+    {
+      "id": "II-077",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-078",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-079",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-080",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-081",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-082",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-083",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-084",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-085",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-086",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-087",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-088",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-089",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-090",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-091",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 11"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-092",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 12"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-093",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 4"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-094",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 8"
+      ],
+      "base": "CC"
+    },
+    {
+      "id": "II-095",
+      "period": "2026-II",
+      "groups": [
+        "2026-II|Programación II|Teoría/práctica|MUL A",
+        "2026-II|Física Mecánica|Teoría|MUL A",
+        "2026-II|Química|Teoría|MUL C",
+        "2026-II|Cálculo Diferencial|Teoría|MUL C",
+        "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
+        "2026-II|Química|Laboratorio|MUL LAB 9"
+      ],
+      "base": "CC"
+    }
+  ],
+  "extensionReferences": [
+    {
+      "period": "2026-II",
+      "activity": "Fútbol",
+      "group": "120",
+      "day": "Viernes",
+      "start": "08:00",
+      "end": "10:00",
+      "hours": 2,
+      "note": "Actividad de Bienestar; equivalencia curricular no confirmada."
+    },
+    {
+      "period": "2026-II",
+      "activity": "Música",
+      "group": "127",
+      "day": "Jueves",
+      "start": "10:00",
+      "end": "12:00",
+      "hours": 2,
+      "note": "Actividad de Bienestar; equivalencia curricular no confirmada."
+    },
+    {
+      "period": "2026-II",
+      "activity": "Voleibol",
+      "group": "133",
+      "day": "Jueves",
+      "start": "10:00",
+      "end": "12:00",
+      "hours": 2,
+      "note": "Actividad de Bienestar; equivalencia curricular no confirmada."
+    },
+    {
+      "period": "2026-II",
+      "activity": "Danza folclórica",
+      "group": "134",
+      "day": "Lunes",
+      "start": "08:00",
+      "end": "10:00",
+      "hours": 2,
+      "note": "Actividad de Bienestar; equivalencia curricular no confirmada."
+    }
+  ]
+}
