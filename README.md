@@ -4,7 +4,7 @@ Paquete estático preparado para publicarse en GitHub Pages mediante un workflow
 
 ## Contenido
 
-- `index.html`: aplicación completa del planificador (catálogo inicial integrado, sin dependencias externas ni servidor).
+- `index.html`: aplicación completa del planificador (catálogo inicial integrado, sin dependencias externas ni servidor). Incluye ahora preferencias de franja horaria para ordenar combinaciones, aplicación inmediata al recorrerlas con flechas e historial local de catálogos importados.
 - `Catalogo_horarios_UMNG_Multimedia_2026.json`: catálogo exportado que también puedes importar desde la aplicación.
 - `.github/workflows/deploy-pages.yml`: publicación automática mediante acciones compatibles con Node.js 24.
 - `.nojekyll`: evita el procesamiento Jekyll de GitHub Pages.
@@ -46,5 +46,9 @@ git push origin main
 - El workflow publica solamente `index.html`, el catálogo JSON y `.nojekyll`; no publica el archivo README ni los archivos internos de `.github`.
 - La app es HTML/CSS/JavaScript autocontenido; no necesita npm, Node local, backend ni servidor.
 - El JSON del catálogo se incluye como respaldo/importación. La app ya trae una copia inicial de los datos integrada en `index.html`.
+- El generador permite priorizar una franja horaria y días preferidos. Primero maximiza las materias cuyos bloques completos caben dentro de esa preferencia y después intenta añadir otras materias sin cruces.
+- El historial conserva las últimas 12 importaciones en el almacenamiento local del navegador; desde allí puedes restaurar o exportar cada catálogo. El respaldo completo JSON también incluye ese historial y las preferencias del generador.
+- Las flechas de combinaciones compatibles aplican directamente el horario seleccionado, sin un botón adicional de carga.
 - Los horarios históricos se deben tratar como referencia, no como oferta oficial futura ni confirmación de cupos.
 - GitHub Pages publica el contenido del repositorio en Internet. No incluyas respaldos personales, perfiles privados ni información sensible en este repositorio.
+- Los perfiles, preferencias e historiales de importación se guardan localmente por navegador. Para moverlos a otro computador, utiliza el respaldo JSON completo.
