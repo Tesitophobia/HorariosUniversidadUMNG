@@ -1,6 +1,6 @@
 {
   "app": "UMNG Schedule Planner Catalog",
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "institution": "Universidad Militar Nueva Granada",
   "program": "Ingeniería Multimedia",
   "campus": "Campus Nueva Granada, Cajicá, Colombia",
@@ -39,7 +39,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "calculo-diferencial",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "160006"
+      ],
+      "code": "160006"
     },
     {
       "id": "2026-I|Cálculo Diferencial|Teoría|MUL B",
@@ -70,7 +79,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "calculo-diferencial",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "160006"
+      ],
+      "code": "160006"
     },
     {
       "id": "2026-I|Cálculo Diferencial|Teoría|MUL C",
@@ -101,7 +119,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "calculo-diferencial",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "160006"
+      ],
+      "code": "160006"
     },
     {
       "id": "2026-I|Física Mecánica|Teoría|MUL A",
@@ -132,7 +159,16 @@
         }
       ],
       "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10020131"
+      ],
+      "code": "10020131"
     },
     {
       "id": "2026-I|Física Mecánica|Teoría|MUL B",
@@ -163,7 +199,16 @@
         }
       ],
       "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10020131"
+      ],
+      "code": "10020131"
     },
     {
       "id": "2026-I|Programación II|Teoría/práctica|MUL A",
@@ -185,7 +230,16 @@
         }
       ],
       "url": "https://umng.edu.co/documents/20127/405582/TECNOLOGIAS%2BDEL%2BCONOCIMIENTO%2B%28CAMPUS%29%2B%284%29.pdf/4f04d9af-f683-e1f0-c357-e510f3d7419f?t=1765454861193",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "programacion-ii",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1800103"
+      ],
+      "code": "1800103"
     },
     {
       "id": "2026-I|Química|Teoría|MUL A",
@@ -207,7 +261,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "quimica",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "130001"
+      ],
+      "code": "130001"
     },
     {
       "id": "2026-I|Química|Teoría|MUL B",
@@ -238,7 +301,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "quimica",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "130001"
+      ],
+      "code": "130001"
     },
     {
       "id": "2026-I|Química|Teoría|MUL C",
@@ -269,7 +341,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "quimica",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "130001"
+      ],
+      "code": "130001"
     },
     {
       "id": "2026-I|Física Mecánica|Laboratorio|MUL LAB 1",
@@ -291,7 +372,16 @@
         }
       ],
       "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10110101"
+      ],
+      "code": "10110101"
     },
     {
       "id": "2026-I|Física Mecánica|Laboratorio|MUL LAB 2",
@@ -313,7 +403,16 @@
         }
       ],
       "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10110101"
+      ],
+      "code": "10110101"
     },
     {
       "id": "2026-I|Física Mecánica|Laboratorio|MUL LAB 3",
@@ -335,7 +434,16 @@
         }
       ],
       "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10110101"
+      ],
+      "code": "10110101"
     },
     {
       "id": "2026-I|Física Mecánica|Laboratorio|MUL LAB 4",
@@ -357,7 +465,16 @@
         }
       ],
       "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10110101"
+      ],
+      "code": "10110101"
     },
     {
       "id": "2026-I|Física Mecánica|Laboratorio|MUL LAB 5",
@@ -379,7 +496,16 @@
         }
       ],
       "url": "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10110101"
+      ],
+      "code": "10110101"
     },
     {
       "id": "2026-I|Química|Laboratorio|MUL LAB 4",
@@ -401,7 +527,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-I|Química|Laboratorio|MUL LAB 5",
@@ -423,7 +558,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-I|Química|Laboratorio|MUL LAB 6",
@@ -445,7 +589,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-I|Química|Laboratorio|MUL LAB 7",
@@ -467,7 +620,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-I|Química|Laboratorio|MUL LAB 8",
@@ -489,7 +651,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-I|Química|Laboratorio|MUL LAB 9",
@@ -511,7 +682,16 @@
         }
       ],
       "url": "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-II|Cálculo Diferencial|Teoría|MUL A",
@@ -542,7 +722,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "calculo-diferencial",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "160006"
+      ],
+      "code": "160006"
     },
     {
       "id": "2026-II|Cálculo Diferencial|Teoría|MUL B",
@@ -573,7 +762,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "calculo-diferencial",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "160006"
+      ],
+      "code": "160006"
     },
     {
       "id": "2026-II|Cálculo Diferencial|Teoría|MUL C",
@@ -604,7 +802,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "calculo-diferencial",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "160006"
+      ],
+      "code": "160006"
     },
     {
       "id": "2026-II|Física Mecánica|Teoría|MUL A",
@@ -635,7 +842,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10020131"
+      ],
+      "code": "10020131"
     },
     {
       "id": "2026-II|Física Mecánica|Teoría|MUL B",
@@ -666,7 +882,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10020131"
+      ],
+      "code": "10020131"
     },
     {
       "id": "2026-II|Programación II|Teoría/práctica|MUL A",
@@ -688,7 +913,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/TECNOLOGIAS-DEL-CONOCIMIENTO-CAMPUS.pdf",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "programacion-ii",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1800103"
+      ],
+      "code": "1800103"
     },
     {
       "id": "2026-II|Química|Teoría|MUL A",
@@ -710,7 +944,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "quimica",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "130001"
+      ],
+      "code": "130001"
     },
     {
       "id": "2026-II|Química|Teoría|MUL B",
@@ -741,7 +984,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "quimica",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "130001"
+      ],
+      "code": "130001"
     },
     {
       "id": "2026-II|Química|Teoría|MUL C",
@@ -772,7 +1024,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
-      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular."
+      "note": "Grupo publicado en carga académica histórica. Verifica disponibilidad al matricular.",
+      "subjectId": "quimica",
+      "componentId": "main",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "130001"
+      ],
+      "code": "130001"
     },
     {
       "id": "2026-II|Física Mecánica|Laboratorio|MUL LAB 1",
@@ -794,7 +1055,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10110101"
+      ],
+      "code": "10110101"
     },
     {
       "id": "2026-II|Física Mecánica|Laboratorio|MUL LAB 2",
@@ -816,7 +1086,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10110101"
+      ],
+      "code": "10110101"
     },
     {
       "id": "2026-II|Física Mecánica|Laboratorio|MUL LAB 3",
@@ -838,7 +1117,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10110101"
+      ],
+      "code": "10110101"
     },
     {
       "id": "2026-II|Física Mecánica|Laboratorio|MUL LAB 4",
@@ -860,7 +1148,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "fisica-mecanica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "10110101"
+      ],
+      "code": "10110101"
     },
     {
       "id": "2026-II|Química|Laboratorio|MUL LAB 10",
@@ -882,7 +1179,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-II|Química|Laboratorio|MUL LAB 11",
@@ -904,7 +1210,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-II|Química|Laboratorio|MUL LAB 12",
@@ -926,7 +1241,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-II|Química|Laboratorio|MUL LAB 4",
@@ -948,7 +1272,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-II|Química|Laboratorio|MUL LAB 6",
@@ -970,7 +1303,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-II|Química|Laboratorio|MUL LAB 8",
@@ -992,7 +1334,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     },
     {
       "id": "2026-II|Química|Laboratorio|MUL LAB 9",
@@ -1014,7 +1365,16 @@
         }
       ],
       "url": "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf",
-      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría."
+      "note": "Laboratorio independiente; confirmar con la coordinación qué grupo corresponde a tu teoría.",
+      "subjectId": "quimica",
+      "componentId": "laboratory",
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "officialCodes": [
+        "1300011"
+      ],
+      "code": "1300011"
     }
   ],
   "sources": [
@@ -1114,7 +1474,9 @@
     "Los horarios son registros históricos publicados para 2026-I y 2026-II; no garantizan la oferta de periodos futuros.",
     "Los horarios de laboratorio se muestran como opciones separadas. Debes confirmar con la coordinación qué laboratorio corresponde a tu grupo teórico.",
     "No se encontró un grupo curricular inequívoco para Extensión Cultural y Deportiva. Las actividades de Bienestar se presentan solo como referencias, no como equivalencias.",
-    "Las combinaciones precalculadas son compatibilidades horarias entre los grupos publicados, no una confirmación de cupos ni de matrícula conjunta."
+    "Las combinaciones precalculadas son compatibilidades horarias entre los grupos publicados, no una confirmación de cupos ni de matrícula conjunta.",
+    "Esquema v2: la identidad lógica de una materia se representa mediante subjectId; cada oferta conserva su código y datos originales.",
+    "Programación II: 10103 (plan de estudios) y 1800103 (horarios del Departamento de Tecnologías del Conocimiento) comparten subjectId para planificación; relación administrativa pendiente de validación institucional."
   ],
   "basePresets": [
     {
@@ -3550,6 +3912,219 @@
       "end": "10:00",
       "hours": 2,
       "note": "Actividad de Bienestar; equivalencia curricular no confirmada."
+    }
+  ],
+  "subjects": [
+    {
+      "subjectId": "calculo-diferencial",
+      "name": "Cálculo Diferencial",
+      "aliases": [],
+      "credits": null,
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "codes": [
+        {
+          "code": "160006",
+          "type": "schedule",
+          "label": "Cálculo Diferencial",
+          "componentId": "main",
+          "institution": "Universidad Militar Nueva Granada",
+          "program": "Ingeniería Multimedia",
+          "campus": "Campus Nueva Granada, Cajicá, Colombia",
+          "sourceUrls": [
+            "https://www.umng.edu.co/documents/20127/405582/MATEMATICAS%2BCAMPUS%2B%281%29.pdf/0bcb8644-b3d7-6b3b-d3a4-33882aa35a85?t=1765453806410",
+            "https://umng.edu.co/wp-content/uploads/2026/06/MATEMATICAS-CAMPUS.pdf"
+          ]
+        }
+      ],
+      "codeRelations": [],
+      "prerequisites": [],
+      "institutions": [
+        "Universidad Militar Nueva Granada"
+      ],
+      "programs": [
+        "Ingeniería Multimedia"
+      ],
+      "campuses": [
+        "Campus Nueva Granada, Cajicá, Colombia"
+      ],
+      "departments": []
+    },
+    {
+      "subjectId": "fisica-mecanica",
+      "name": "Física Mecánica",
+      "aliases": [],
+      "credits": null,
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "codes": [
+        {
+          "code": "10020131",
+          "type": "schedule",
+          "label": "Física Mecánica",
+          "componentId": "main",
+          "institution": "Universidad Militar Nueva Granada",
+          "program": "Ingeniería Multimedia",
+          "campus": "Campus Nueva Granada, Cajicá, Colombia",
+          "sourceUrls": [
+            "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
+            "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+          ]
+        },
+        {
+          "code": "10110101",
+          "type": "schedule",
+          "label": "Física Mecánica",
+          "componentId": "laboratory",
+          "institution": "Universidad Militar Nueva Granada",
+          "program": "Ingeniería Multimedia",
+          "campus": "Campus Nueva Granada, Cajicá, Colombia",
+          "sourceUrls": [
+            "https://umng.edu.co/documents/20127/405582/FISICA%2B%284%29.pdf/9c9bf30a-0edd-42f3-b898-8dd52205eda8?t=1765452388411",
+            "https://umng.edu.co/wp-content/uploads/2026/06/FISICA.pdf"
+          ]
+        }
+      ],
+      "codeRelations": [],
+      "prerequisites": [],
+      "institutions": [
+        "Universidad Militar Nueva Granada"
+      ],
+      "programs": [
+        "Ingeniería Multimedia"
+      ],
+      "campuses": [
+        "Campus Nueva Granada, Cajicá, Colombia"
+      ],
+      "departments": []
+    },
+    {
+      "subjectId": "programacion-ii",
+      "name": "Programación II",
+      "aliases": [
+        "Programación II (Multi)"
+      ],
+      "credits": null,
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "codes": [
+        {
+          "code": "10103",
+          "type": "curriculum",
+          "label": "Programación II",
+          "componentId": "main",
+          "institution": "Universidad Militar Nueva Granada",
+          "program": "Ingeniería Multimedia",
+          "campus": "Campus Nueva Granada, Cajicá, Colombia",
+          "sourceUrls": [],
+          "note": "Código de plan de estudios indicado para la relación lógica de planificación."
+        },
+        {
+          "code": "1800103",
+          "type": "schedule",
+          "label": "Programación II (Multi)",
+          "componentId": "main",
+          "institution": "Universidad Militar Nueva Granada",
+          "program": "Ingeniería Multimedia",
+          "campus": "Campus Nueva Granada, Cajicá, Colombia",
+          "sourceUrls": [
+            "https://umng.edu.co/documents/20127/405582/TECNOLOGIAS%2BDEL%2BCONOCIMIENTO%2B%28CAMPUS%29%2B%284%29.pdf/4f04d9af-f683-e1f0-c357-e510f3d7419f?t=1765454861193",
+            "https://umng.edu.co/wp-content/uploads/2026/06/TECNOLOGIAS-DEL-CONOCIMIENTO-CAMPUS.pdf"
+          ]
+        }
+      ],
+      "codeRelations": [
+        {
+          "id": "programacion-ii-10103-1800103",
+          "codes": [
+            "10103",
+            "1800103"
+          ],
+          "status": "pending-validation",
+          "planningRule": "same-subject",
+          "administrativeInterchangeability": false,
+          "evidence": [],
+          "note": "Se agrupan como una sola materia para planificación por solicitud del usuario. La UMNG aún debe confirmar si los códigos son equivalentes o intercambiables para matrícula."
+        }
+      ],
+      "prerequisites": [],
+      "institutions": [
+        "Universidad Militar Nueva Granada"
+      ],
+      "programs": [
+        "Ingeniería Multimedia"
+      ],
+      "campuses": [
+        "Campus Nueva Granada, Cajicá, Colombia"
+      ],
+      "departments": []
+    },
+    {
+      "subjectId": "quimica",
+      "name": "Química",
+      "aliases": [],
+      "credits": null,
+      "institution": "Universidad Militar Nueva Granada",
+      "program": "Ingeniería Multimedia",
+      "campus": "Campus Nueva Granada, Cajicá, Colombia",
+      "codes": [
+        {
+          "code": "130001",
+          "type": "schedule",
+          "label": "Química",
+          "componentId": "main",
+          "institution": "Universidad Militar Nueva Granada",
+          "program": "Ingeniería Multimedia",
+          "campus": "Campus Nueva Granada, Cajicá, Colombia",
+          "sourceUrls": [
+            "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+            "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+          ]
+        },
+        {
+          "code": "1300011",
+          "type": "schedule",
+          "label": "Química",
+          "componentId": "laboratory",
+          "institution": "Universidad Militar Nueva Granada",
+          "program": "Ingeniería Multimedia",
+          "campus": "Campus Nueva Granada, Cajicá, Colombia",
+          "sourceUrls": [
+            "https://www.umng.edu.co/documents/20127/405582/QUIMICA%2B%285%29.pdf/d7cdae9e-0d73-2784-1868-5a0e4d4e8410?t=1765454173537",
+            "https://umng.edu.co/wp-content/uploads/2026/06/QUIMICA.pdf"
+          ]
+        }
+      ],
+      "codeRelations": [],
+      "prerequisites": [],
+      "institutions": [
+        "Universidad Militar Nueva Granada"
+      ],
+      "programs": [
+        "Ingeniería Multimedia"
+      ],
+      "campuses": [
+        "Campus Nueva Granada, Cajicá, Colombia"
+      ],
+      "departments": []
+    }
+  ],
+  "codeRelations": [
+    {
+      "id": "programacion-ii-10103-1800103",
+      "codes": [
+        "10103",
+        "1800103"
+      ],
+      "status": "pending-validation",
+      "planningRule": "same-subject",
+      "administrativeInterchangeability": false,
+      "evidence": [],
+      "note": "Se agrupan como una sola materia para planificación por solicitud del usuario. La UMNG aún debe confirmar si los códigos son equivalentes o intercambiables para matrícula.",
+      "subjectId": "programacion-ii"
     }
   ]
 }
