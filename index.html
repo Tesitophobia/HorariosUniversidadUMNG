@@ -176,7 +176,7 @@ body.calendar-pointer-active{user-select:none;cursor:grabbing}
         <div class="side-section"><h3>Detalle de los grupos elegidos</h3><div id="selectedDetails" class="source-list"><span class="muted" style="font-size:11px">Agrega un grupo para ver aquí su detalle.</span></div></div>
       </div>
       <div class="panel" id="savedSchedulesPanel"><div class="panel-head"><div><div class="panel-title">Mis horarios guardados</div><div class="panel-sub">Guarda varias alternativas, navega entre ellas con las flechas y exporta cada horario a Excel o JSON.</div></div><span class="tag" id="savedCount">0 opciones</span></div><div class="saved-wrap"><div class="saved-intro"><p>Las opciones se guardan en este navegador. Puedes conservar varias propuestas para el mismo periodo sin perder el horario que estás editando.</p><button class="btn primary" id="saveScheduleBtnSecondary">＋ Guardar horario actual</button></div><div class="saved-list" id="savedSchedulesList"><div class="saved-empty">Todavía no has guardado alternativas. Organiza un horario y pulsa “Guardar opción”.</div></div></div></div>
-      <div class="panel" id="generatorPanel"><div class="panel-head"><div><div class="panel-title">Generar todos los horarios posibles</div><div class="panel-sub">Elige las materias que necesitas y el sistema probará todas las combinaciones sin cruces.</div></div><span class="tag">Generador</span></div><div class="workbench-grid"><div class="workbench-box"><h3>Materias que quiero combinar</h3><p>Se elige un grupo por cada categoría marcada. Puedes desmarcar laboratorios u otras asignaturas que no vayas a cursar.</p><div class="field" style="margin:10px 0 12px"><label for="generatorProgramScope">Programa de las ofertas</label><select class="select" id="generatorProgramScope" style="width:100%;min-width:0"><option value="Ingeniería Multimedia">Ingeniería Multimedia</option></select><small class="muted">Cada combinación generada mantiene un solo programa cuando las ofertas indican esa información. Las materias sin programa declarado se tratan como transversales.</small></div><div class="category-list" id="generatorCategoryList"></div>
+      <div class="panel" id="generatorPanel"><div class="panel-head"><div><div class="panel-title">Generar todos los horarios posibles</div><div class="panel-sub">Elige las materias que necesitas y el sistema probará todas las combinaciones sin cruces.</div></div><span class="tag">Generador</span></div><div class="workbench-grid"><div class="workbench-box"><h3>Materias que quiero combinar</h3><p>Se elige <strong>un solo grupo por componente</strong>: una teoría por materia, un laboratorio por materia cuando aplique y una sola actividad de Extensión. Los grupos alternativos nunca se agregan todos juntos.</p><div class="workbench-actions" style="margin:8px 0 12px"><button class="btn danger" id="excludeUncertainBtn" type="button">Excluir ofertas no confirmadas</button></div><div class="field" style="margin:10px 0 12px"><label for="generatorProgramScope">Programa de las ofertas</label><select class="select" id="generatorProgramScope" style="width:100%;min-width:0"><option value="Ingeniería Multimedia">Ingeniería Multimedia</option></select><small class="muted">Cada combinación generada mantiene un solo programa cuando las ofertas indican esa información. Las materias sin programa declarado se tratan como transversales.</small></div><div class="category-list" id="generatorCategoryList"></div>
 <div class="preference-box">
   <div class="preference-head"><strong>Preferencias de horario</strong><label class="preference-enable"><input type="checkbox" id="timePreferenceEnabled"> Priorizar mi franja</label></div>
   <div class="preference-grid">
@@ -186,7 +186,7 @@ body.calendar-pointer-active{user-select:none;cursor:grabbing}
   <div class="field"><label>Días preferidos <span style="font-weight:400;text-transform:none;letter-spacing:0">(sin marcar = todos)</span></label><div class="pref-days" id="preferredDays"><label class="pref-day"><input type="checkbox" data-pref-day value="Lunes"> Lun</label><label class="pref-day"><input type="checkbox" data-pref-day value="Martes"> Mar</label><label class="pref-day"><input type="checkbox" data-pref-day value="Miércoles"> Mié</label><label class="pref-day"><input type="checkbox" data-pref-day value="Jueves"> Jue</label><label class="pref-day"><input type="checkbox" data-pref-day value="Viernes"> Vie</label><label class="pref-day"><input type="checkbox" data-pref-day value="Sábado"> Sáb</label><label class="pref-day"><input type="checkbox" data-pref-day value="Domingo"> Dom</label></div></div>
   <div class="preference-help">El generador prioriza el mayor número de materias cuyos bloques completos queden dentro de esta franja. Después intenta añadir la mayor cantidad posible de materias adicionales sin cruces. La preferencia ordena los resultados; no excluye automáticamente las clases fuera del rango.</div>
 </div>
-<div class="workbench-actions"><button class="btn primary" id="generateSchedulesBtn">Generar combinaciones</button><button class="btn" id="clearGeneratedBtn">Volver a horarios base</button></div><div class="status-inline" id="generatorStatus">Selecciona las materias para comenzar.</div></div><div class="workbench-box"><h3>¿Qué hace el generador?</h3><p>Combina grupos de la misma asignatura/tipo, descarta los cruces y crea una plantilla por cada combinación compatible. Si activas una franja preferida, también prueba omitir categorías que no encajen y ordena las mejores combinaciones según tus prioridades. Las flechas aplican cada horario al instante.</p><div class="notice warn"><strong>Límite de seguridad:</strong> guarda hasta 5.000 combinaciones por periodo para evitar congelar el navegador. No confirma cupos ni relaciones obligatorias entre teoría y laboratorio.</div><div class="workbench-actions"><button class="btn" id="downloadGeneratedBtn">Exportar combinaciones JSON</button></div></div></div></div>
+<div class="workbench-actions"><button class="btn primary" id="generateSchedulesBtn">Generar combinaciones</button><button class="btn" id="clearGeneratedBtn">Volver a horarios base</button></div><div class="status-inline" id="generatorStatus">Selecciona las materias para comenzar.</div></div><div class="workbench-box"><h3>¿Qué hace el generador?</h3><p>Para cada materia elige exactamente una oferta de cada componente disponible: una teoría/práctica y, si existe, un laboratorio. Extensión Cultural y Deportiva se modela como una sola categoría de alternativas: se selecciona una actividad, nunca las 68 a la vez. Las combinaciones descartan cruces y las flechas aplican cada horario al instante.</p><div class="notice warn"><strong>Límite de seguridad:</strong> guarda hasta 5.000 combinaciones por periodo para evitar congelar el navegador. No confirma cupos ni relaciones obligatorias entre teoría y laboratorio.</div><div class="workbench-actions"><button class="btn" id="downloadGeneratedBtn">Exportar combinaciones JSON</button></div></div></div></div>
       <div class="panel" id="profilesPanel"><div class="panel-head"><div><div class="panel-title">Perfiles y respaldos</div><div class="panel-sub">Guarda configuraciones completas para distintos estudiantes, periodos o planes de matrícula.</div></div><span class="tag" id="profileCount">0 perfiles</span></div><div class="workbench-grid"><div class="workbench-box"><h3>Perfiles</h3><p>Un perfil conserva tu catálogo importado, materias seleccionadas, bloques imaginarios, horarios guardados y combinaciones generadas.</p><div class="workbench-actions"><button class="btn primary" id="saveProfileBtn">＋ Guardar perfil actual</button></div><div class="profile-list" id="profilesList"><div class="saved-empty">Todavía no hay perfiles guardados.</div></div></div><div class="workbench-box"><h3>Un solo archivo para todo</h3><p>Exporta o importa un respaldo único con todos los perfiles, horarios guardados, catálogos y combinaciones generadas.</p><div class="workbench-actions"><button class="btn primary" id="exportAllDataBtn">Descargar respaldo JSON</button><button class="btn" id="importBackupBtn">Importar respaldo</button><input type="file" class="hidden" id="backupFile" accept=".json,application/json"></div><div class="status-inline" id="backupStatus">El respaldo no reemplaza la matrícula oficial.</div></div></div></div>
 
       <div class="panel"><div class="panel-head"><div><div class="panel-title">Fuentes y criterios</div><div class="panel-sub">Consulta los documentos institucionales utilizados para los grupos.</div></div></div><div class="side-section" style="border-top:0"><div class="source-list" id="sourceList"></div></div><div class="side-section"><h3>Notas de interpretación</h3><div id="notesList" class="source-list"></div></div></div>
@@ -209,7 +209,7 @@ let calendarGesture=null;
 const $=id=>document.getElementById(id);
 const IMPORTED_OFFERINGS_KEY='umng-planner-imported-offerings-v1';
 const IMPORTED_SUBJECTS_KEY='umng-planner-imported-subjects-v2';
-const GENERATED_PRESETS_KEY='umng-planner-generated-presets-v1';
+const GENERATED_PRESETS_KEY='umng-planner-generated-presets-v2';
 const PROFILES_KEY='umng-planner-profiles-v1';
 const IMPORT_HISTORY_KEY='umng-planner-import-history-v1';
 const volatileStore=new Map();let storageFallbackActive=false;
@@ -245,7 +245,14 @@ const fmtHours=n=>Number.isInteger(n)?String(n):n.toFixed(1);
 function normalizeNameKey(value){return String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
 function stableSubjectId(name){return normalizeNameKey(name).replace(/\s+/g,'-')||'materia-sin-nombre';}
 function stableSubjectIdForOffering(o){const base=stableSubjectId(o.subject||o.name);const scope=o.program||o.audienceCode||'';return scope?`${base}--${stableSubjectId(scope)}`:base;}
-function offeringComponentId(o){if(o?.componentId)return String(o.componentId);return /laboratorio/i.test(String(o?.type||''))?'laboratory':'main';}
+function offeringComponentId(o){
+  // Canonicalizar el componente sin modificar los códigos ni los metadatos originales.
+  const type=normalizeNameKey(o?.type||'');
+  const raw=normalizeNameKey(o?.componentId||'');
+  if(o?.subjectId==='extension-cultural-deportiva'||/actividad|bienestar|electiva/.test(type)||raw==='activity')return 'activity';
+  if(/laboratorio|laboratory/.test(type)||/laboratorio|laboratory|lab/.test(raw))return 'laboratory';
+  return 'main';
+}
 function collectOfferingCodes(o){const out=[];const add=v=>{if(v===null||v===undefined)return;if(typeof v==='object')v=v.code;if(v===null||v===undefined)return;const c=String(v).trim();if(c&&!out.includes(c))out.push(c);};add(o?.code);(Array.isArray(o?.officialCodes)?o.officialCodes:[]).forEach(add);(Array.isArray(o?.codes)?o.codes:[]).forEach(add);(o?.blocks||[]).forEach(b=>add(b.code));return out;}
 function normalizeSubjectDefinition(raw,context={}){
   if(!raw||typeof raw!=='object')throw new Error('Una definición de materia no es un objeto.');
@@ -479,8 +486,7 @@ function renderPresetSelect(){
 }
 function applyPreset(p,announce=true){
   if(!p){toast('No hay una combinación disponible para este periodo.');return;}
-  const seen=new Set(),clean=[];
-  [...(p.groups||[])].forEach(id=>{const o=offeringById.get(id);if(!o)return;const k=key(o);if(seen.has(k))return;seen.add(k);clean.push(id);});
+  const clean=sanitizeGeneratedGroups(p.groups||[]);
   state.selected[state.period]=clean;
   state.manual[state.period]=[];
   state.activeSavedId=null;save();renderAll();
@@ -785,17 +791,27 @@ function generatorCategories(period=state.period){
  const map=new Map();
  const scope=$('generatorProgramScope')?.value??state.generatorProgram??DATA.program??'__all__';
  allOfferings.filter(o=>o.period===period&&(scope==='__all__'||!o.program||normalizeNameKey(o.program)===normalizeNameKey(scope))).forEach(o=>{
-   const id=key(o);if(!map.has(id)){const component=offeringComponentId(o);map.set(id,{id,subjectId:o.subjectId,subject:displaySubjectName(o),componentId:component,type:component==='laboratory'?'Laboratorio':component==='activity'?'Actividad':'Principal',options:[],programs:new Set()});}
+   const id=key(o);if(!map.has(id)){const component=offeringComponentId(o);map.set(id,{id,subjectId:o.subjectId,subject:displaySubjectName(o),componentId:component,type:component==='laboratory'?'Laboratorio':component==='activity'?'Actividad':'Teoría/práctica',options:[],programs:new Set()});}
    const c=map.get(id);c.options.push(o);if(o.program)c.programs.add(o.program);
  });
- return [...map.values()].map(c=>({...c,programs:[...c.programs]})).sort((a,b)=>a.subject.localeCompare(b.subject,'es')||a.type.localeCompare(b.type,'es'));
+ return [...map.values()].map(c=>({...c,programs:[...c.programs],uncertain:c.subjectId==='extension-cultural-deportiva'||c.options.some(o=>o.electiveFlag||o.enrollmentStatus==='pending-eligibility')})).sort((a,b)=>a.subject.localeCompare(b.subject,'es')||a.type.localeCompare(b.type,'es'));
 }
 function renderGeneratorCategories(){
  const root=$('generatorCategoryList');if(!root)return;renderGeneratorProgramScope();const cats=generatorCategories();
  if(!cats.length){root.innerHTML='<div class="saved-empty">No hay grupos para este periodo. Importa un catálogo.</div>';return;}
- root.innerHTML=cats.map(c=>{const warnings=c.options.some(o=>getPendingEquivalenceWarnings(o).length);const electiveCount=c.options.filter(o=>o.electiveFlag).length;const scopes=c.programs.length?` · ${c.programs.map(escapeHTML).join(', ')}`:'';return `<label class="category-option"><input type="checkbox" data-gen-category="${escapeHTML(c.id)}" checked><span>${escapeHTML(c.subject)}<small>${escapeHTML(c.type)} · ${c.options.length} grupo(s) · ${escapeHTML(c.subjectId)}${scopes}</small>${warnings?'<small style="color:#f2c879">Incluye códigos con equivalencia pendiente de validación.</small>':''}${electiveCount?`<small class="generator-elective-warning">⚠ ${electiveCount} opción(es) publicadas como ELECTIVA; su uso para cubrir Extensión no está confirmado.</small>`:''}</span></label>`}).join('');
+ root.innerHTML=cats.map(c=>{const warnings=c.options.some(o=>getPendingEquivalenceWarnings(o).length);const electiveCount=c.options.filter(o=>o.electiveFlag||o.enrollmentStatus==='pending-eligibility').length;const scopes=c.programs.length?` · ${c.programs.map(escapeHTML).join(', ')}`:'';const groupLabel=c.componentId==='activity'?'elige 1 actividad':c.componentId==='laboratory'?'elige 1 laboratorio':'elige 1 grupo';return `<label class="category-option"><input type="checkbox" data-gen-category="${escapeHTML(c.id)}" checked><span>${escapeHTML(c.subject)} · ${escapeHTML(c.type)}<small>${groupLabel} · ${c.options.length} alternativa(s) · ${escapeHTML(c.subjectId)}${scopes}</small>${warnings?'<small style="color:#f2c879">Código curricular relacionado pendiente de validación administrativa; el horario sí está publicado.</small>':''}${c.uncertain?'<small class="generator-elective-warning">⚠ Reconocimiento de esta actividad para Extensión no confirmado.</small>':''}${electiveCount?`<small class="generator-elective-warning">⚠ ${electiveCount} oferta(s) marcada(s) como ELECTIVA / pendiente de elegibilidad.</small>`:''}</span></label>`}).join('');
 }
 function makeEventsForOffering(o){return o.blocks.map((b,i)=>({...b,subject:displaySubjectName(o),subjectId:o.subjectId,group:o.group,program:o.program,audienceCode:o.audienceCode,eventId:`gen:${o.id}#${i}`}));}
+function canAddGeneratorOffering(chosenIds,candidate){
+  const sid=candidate.subjectId||stableSubjectId(candidate.subject||candidate.name);
+  const component=offeringComponentId(candidate);
+  return (chosenIds||[]).every(id=>{const existing=offeringById.get(id);if(!existing)return true;return !((existing.subjectId||stableSubjectId(existing.subject||existing.name))===sid&&offeringComponentId(existing)===component);});
+}
+function sanitizeGeneratedGroups(ids){
+  const seen=new Set(),out=[];
+  for(const id of ids||[]){const o=offeringById.get(id);if(!o)continue;const signature=key(o);if(seen.has(signature))continue;seen.add(signature);out.push(id);}
+  return out;
+}
 function generatorProgramCompatible(chosenIds,candidate){const chosen=(chosenIds||[]).map(id=>offeringById.get(id)).filter(Boolean);if(candidate.program){const p=normalizeNameKey(candidate.program);return chosen.every(existing=>!existing.program||normalizeNameKey(existing.program)===p);}if(candidate.audienceCode&&!chosen.some(o=>o.program)){const audience=normalizeNameKey(candidate.audienceCode);return chosen.every(existing=>!existing.audienceCode||normalizeNameKey(existing.audienceCode)===audience);}return true;}
 function selectedGeneratorProgram(chosenIds){const values=[...new Set((chosenIds||[]).map(id=>offeringById.get(id)?.program).filter(Boolean))];return values.length===1?values[0]:values.length?'Varios programas':null;}
 function readTimePreference(){
@@ -854,7 +870,7 @@ function generatePreferredSchedules(categories,pref){
     const category=ordered[index];
     for(const o of category.options){
       const incoming=makeEventsForOffering(o);
-      if(generatorProgramCompatible(chosen,o)&&clashes([...events,...incoming]).length===0){dfs(index+1,[...chosen,o.id],[...events,...incoming]);if(truncated&&nodes>NODE_LIMIT)return;}
+      if(canAddGeneratorOffering(chosen,o)&&generatorProgramCompatible(chosen,o)&&clashes([...events,...incoming]).length===0){dfs(index+1,[...chosen,o.id],[...events,...incoming]);if(truncated&&nodes>NODE_LIMIT)return;}
     }
     // Omitir una categoría permite priorizar las materias que sí caben en la franja deseada.
     dfs(index+1,chosen,events);
@@ -868,7 +884,7 @@ function generateAllPossibleSchedules(){
   const checked=[...$('generatorCategoryList').querySelectorAll('input[data-gen-category]:checked')].map(x=>x.dataset.genCategory);
   if(!checked.length){toast('Selecciona al menos una materia o tipo de grupo.');return;}
   const map=new Map(generatorCategories().map(c=>[c.id,c]));
-  const categories=checked.map(id=>map.get(id)).filter(Boolean).sort((a,b)=>a.options.length-b.options.length);
+  const categories=[...new Map(checked.map(id=>map.get(id)).filter(Boolean).map(c=>[c.id,c])).values()].sort((a,b)=>a.options.length-b.options.length);
   if(categories.some(c=>!c.options.length)){toast('Una categoría no tiene grupos disponibles.');return;}
   const pref=readTimePreference();state.timePreference=pref;save();
   let results=[],truncated=false,detail='';
@@ -877,7 +893,7 @@ function generateAllPossibleSchedules(){
     const outcome=generatePreferredSchedules(categories,pref);results=outcome.results;truncated=outcome.truncated;
     detail=`Ordenados por materias dentro de ${pref.start}–${pref.end}${pref.days.length?' · '+pref.days.join(', '):' · todos los días'}.`;
   }else{
-    const LIMIT=5000;const dfs=(index,chosen,events)=>{if(results.length>=LIMIT){truncated=true;return;}if(index===categories.length){results.push({id:`GEN-${state.period}-${String(results.length+1).padStart(4,'0')}`,period:state.period,groups:[...chosen],programScope:selectedGeneratorProgram(chosen),base:'USER_GENERATOR'});return;}for(const o of categories[index].options){const incoming=makeEventsForOffering(o);if(generatorProgramCompatible(chosen,o)&&clashes([...events,...incoming]).length===0){dfs(index+1,[...chosen,o.id],[...events,...incoming]);if(truncated)return;}}};
+    const LIMIT=5000;const dfs=(index,chosen,events)=>{if(results.length>=LIMIT){truncated=true;return;}if(index===categories.length){results.push({id:`GEN-${state.period}-${String(results.length+1).padStart(4,'0')}`,period:state.period,groups:[...chosen],programScope:selectedGeneratorProgram(chosen),base:'USER_GENERATOR'});return;}for(const o of categories[index].options){const incoming=makeEventsForOffering(o);if(canAddGeneratorOffering(chosen,o)&&generatorProgramCompatible(chosen,o)&&clashes([...events,...incoming]).length===0){dfs(index+1,[...chosen,o.id],[...events,...incoming]);if(truncated)return;}}};
     dfs(0,[],[]);
   }
   generatedPresetsByPeriod[state.period]=results;
@@ -1090,17 +1106,18 @@ $('manualForm').addEventListener('submit',e=>{e.preventDefault();const start=$('
 $('officialModeBtn').addEventListener('click',()=>setMode('official'));$('imaginaryModeBtn').addEventListener('click',()=>setMode('imaginary'));$('addImaginaryBtn').addEventListener('click',openImaginary);$('imaginaryForm').addEventListener('submit',e=>{e.preventDefault();addImaginaryCourse();});$('cancelImaginaryBtn').addEventListener('click',closeImaginary);$('imaginaryModal').addEventListener('click',e=>{if(e.target===$('imaginaryModal'))closeImaginary();});
 $('openPromptBtn').addEventListener('click',openPrompt);$('closePromptBtn').addEventListener('click',()=>$('promptModal').classList.remove('open'));$('refreshPromptBtn').addEventListener('click',()=>$('generatedPrompt').value=makeResearchPrompt());$('copyPromptBtn').addEventListener('click',copyPrompt);$('promptModal').addEventListener('click',e=>{if(e.target===$('promptModal'))$('promptModal').classList.remove('open');});
 $('importCatalogBtn').addEventListener('click',()=>$('catalogFile').click());$('catalogFile').addEventListener('change',e=>{if(e.target.files[0])importCatalog(e.target.files[0]);e.target.value='';});$('downloadCurrentCatalogBtn').addEventListener('click',downloadCurrentCatalog);
-$('generateSchedulesBtn').addEventListener('click',generateAllPossibleSchedules);$('clearGeneratedBtn').addEventListener('click',clearGeneratedSchedules);$('downloadGeneratedBtn').addEventListener('click',downloadGeneratedJSON);
+$('generateSchedulesBtn').addEventListener('click',generateAllPossibleSchedules);$('clearGeneratedBtn').addEventListener('click',clearGeneratedSchedules);$('downloadGeneratedBtn').addEventListener('click',downloadGeneratedJSON);$('excludeUncertainBtn').addEventListener('click',()=>{const uncertain=generatorCategories().filter(c=>c.uncertain);let removed=0;uncertain.forEach(c=>{const box=$(`generatorCategoryList`).querySelector(`input[data-gen-category="${CSS.escape(c.id)}"]`);if(box&&box.checked){box.checked=false;removed++;}});if(!removed){toast('No hay ofertas dudosas seleccionadas para excluir.');return;}generateAllPossibleSchedules();toast(`Se excluyeron ${removed} categoría(s) con reconocimiento pendiente y se recalcularon las combinaciones.`);});
 $('timePreferenceEnabled').addEventListener('change',saveTimePreference);$('preferredStart').addEventListener('change',saveTimePreference);$('preferredEnd').addEventListener('change',saveTimePreference);document.querySelectorAll('[data-pref-day]').forEach(x=>x.addEventListener('change',saveTimePreference));
 $('generatorProgramScope').addEventListener('change',e=>{state.generatorProgram=e.target.value;save();renderGeneratorCategories();$('generatorStatus').textContent='Programa de las ofertas actualizado. Genera de nuevo para recalcular las combinaciones.';});
 $('saveProfileBtn').addEventListener('click',saveProfile);$('exportAllDataBtn').addEventListener('click',exportAllData);$('importBackupBtn').addEventListener('click',()=>$('backupFile').click());$('backupFile').addEventListener('change',e=>{if(e.target.files[0])importBackup(e.target.files[0]);e.target.value='';});
 loadSaved();
-const CURRENT_OFFER_INIT_KEY='umng-current-offer-2027-I-initialized-v2';
+const CURRENT_OFFER_INIT_KEY='umng-current-offer-2027-I-initialized-v3';
 if(safeStorageGet(CURRENT_OFFER_INIT_KEY)!=='1'){
   state.period=DATA.defaultPeriod||'2027-I';ensurePeriod(state.period);
   const initialPreset=(DATA.presets||[]).find(p=>p.id==='2027-I-OFERTA-INICIAL');
-  if(initialPreset&&(!state.selected[state.period]||!state.selected[state.period].length)){
-    state.selected[state.period]=initialPreset.groups.filter(id=>offeringById.has(id));
+  if(initialPreset){
+    // Migración de la selección inicial: limpia grupos duplicados heredados de versiones anteriores.
+    state.selected[state.period]=sanitizeGeneratedGroups(initialPreset.groups.filter(id=>offeringById.has(id)));
     state.manual[state.period]=[];
   }
   state.mode='official';state.activeSavedId=null;
